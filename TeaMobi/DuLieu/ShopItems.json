@@ -653,10 +653,10 @@
     "iconId": 5550,
     "gia": 70,
     "ten": "Nón noel",
-    "moTa": "Cộng 5%tc 5%pt và 3000 HP MP",
+    "moTa": "Cộng 5%tc 5%pt, 3000 HP MP và tăng 50% băng lan, sét lan, độc lan, lửa lan",
     "loaiTien": 0,
     "loaiShop": 1,
-    "coTheBan": false,
+    "coTheBan": true,
     "giaTri": 1
   },
   {
@@ -1220,7 +1220,7 @@
     "moTa": "",
     "loaiTien": 0,
     "loaiShop": 0,
-    "coTheBan": false,
+    "coTheBan": true,
     "giaTri": 1
   },
   {
@@ -1268,7 +1268,7 @@
     "moTa": "",
     "loaiTien": 0,
     "loaiShop": 1,
-    "coTheBan": false,
+    "coTheBan": true,
     "giaTri": 1
   },
   {
@@ -1280,7 +1280,7 @@
     "moTa": "",
     "loaiTien": 0,
     "loaiShop": 1,
-    "coTheBan": false,
+    "coTheBan": true,
     "giaTri": 1
   },
   {
